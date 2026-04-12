@@ -287,7 +287,6 @@ async def get_trip_session(
     
     return trip_session
 
-
 @router.post("/trip-monitoring/sessions/{trip_session_id}/cancel", response_model=TripSessionCancelResponse)
 async def cancel_trip_session(
     trip_session_id: int,
